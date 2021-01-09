@@ -1,5 +1,7 @@
-# On Primes
----
+On Primes
+
+
+
 Contributor:
 * Subimal Deb
 ---
@@ -9,3 +11,5 @@ This repository is a collection of codes for testing and generating primes. In m
 
 **Disclaimer:** No warranty or claims for the result of execution (if you brick your system), accuracy or performance. I am providing the results of the profiled runs. You are welcome to contribute to the code.
 
+## Generating primes
+A typical Problem is to generate a list of prime numbers from 1 to N
