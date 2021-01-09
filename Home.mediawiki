@@ -13,4 +13,6 @@ This repository is a collection of codes for testing and generating primes. In m
 == Generating primes ==
 A typical Problem is to generate a list of prime numbers from 1 to N.
 
-The following [sieves for generating prime numbers](https://en.wikipedia.org/wiki/Generation_of_primes#Prime_sieves) have been implemented. 
+The following [https://en.wikipedia.org/wiki/Generation_of_primes#Prime_sieves sieves for generating prime numbers] have been implemented. 
+* [https://en.wikipedia.org/wiki/Sieve_of_Eratosthenes Sieve of Erastothenes] | Code: [.py] | [Examples] | [Tests] |
+* [https://en.wikipedia.org/wiki/Sieve_of_Sundaram Sieve of Sundaram] | Code: [.py] | [Examples] | [Tests] |
