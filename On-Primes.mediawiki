@@ -26,10 +26,12 @@ A typical Problem is to generate a list of prime numbers from 1 to N.
 
 The following [https://en.wikipedia.org/wiki/Generation_of_primes#Prime_sieves sieves for generating prime numbers] have been implemented. 
 * [https://en.wikipedia.org/wiki/Sieve_of_Eratosthenes Sieve of Erastothenes] 
+** [https://github.com/subimal/On-Primes/wiki/The-Sieve-of-Erastothenes The algorithm]. You will also find the algorithm explained on the Wikipedia page.
 ** Code: [https://github.com/subimal/On-Primes/blob/main/PrimeSieves/Erastothenes.py .py] 
 ** [Examples] 
 ** [Tests]
 * [https://en.wikipedia.org/wiki/Sieve_of_Sundaram Sieve of Sundaram] 
+** [ The algorithm]. You will also find the algorithm explained on the Wikipedia page.
 ** Code: [https://github.com/subimal/On-Primes/blob/main/PrimeSieves/Sundaram.py .py] 
 ** [Examples] 
 ** [Tests]
