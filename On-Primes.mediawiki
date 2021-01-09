@@ -31,10 +31,10 @@ The following [https://en.wikipedia.org/wiki/Generation_of_primes#Prime_sieves s
 ** [Examples] 
 ** [Tests]
 * [https://en.wikipedia.org/wiki/Sieve_of_Sundaram Sieve of Sundaram] 
-** [ The algorithm]. You will also find the algorithm explained on the Wikipedia page.
+** [. The algorithm]. You will also find the algorithm explained on the Wikipedia page.
 ** Code: [https://github.com/subimal/On-Primes/blob/main/PrimeSieves/Sundaram.py .py] 
-** [Examples] 
-** [Tests]
+** [. Examples] 
+** [. Tests]
 
 == How to use this code ==
 This repository has python (3) codes. 
