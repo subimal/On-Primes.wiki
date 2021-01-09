@@ -17,7 +17,9 @@ Please note that the repository and the wiki is a work in progress. If you do no
 *** wiki
 
 == ''Disclaimer'' ==
-No warranty or claims for the result of execution (if you brick your system), accuracy or performance. I am providing the results of the profiled runs. You are welcome to contribute to the code.
+No warranty or claims for the result of execution (if you brick your system), accuracy or performance. I am providing the results of the profiled runs. 
+
+Please remember that you are welcome to contribute.
 
 == What is here ==
 === Generating primes ===
@@ -36,7 +38,7 @@ The following [https://en.wikipedia.org/wiki/Generation_of_primes#Prime_sieves s
 == How to use this code ==
 This repository has python (3) codes. 
 
-The codes for generating primes which use sieves are in a folder called `PrimeSieves`. There is a `__init__.py` file in it. This will enable you to use it like a module. 
+The codes for generating primes which use sieves are in a folder called <code>PrimeSieves</code>. There is a <code>__init__.py</code> file in it. This will enable you to use it like a module. 
 
 I am assuming the following directory structure.
 
@@ -55,9 +57,9 @@ Your-working-directory/
      |
 ```
 
-I will assume that `test.py` is your python(3) code in the examples.
+I will assume that <code>test.py</code> is your python(3) code in the examples.
 
-So you have two options - Put `PrimeSieves/` (along with its contents) in
-1. your working directory
-2. a separate path where you place your other modules for importing. Here is a [https://stackoverflow.com/questions/16196268/where-should-i-put-my-own-python-module-so-that-it-can-be-imported Stackoverflow thread] that you should find helpful.
+So you have two options - Put <code>PrimeSieves/</code> (along with its contents) in
+# your working directory
+# a separate path where you place your other modules for importing. Here is a [https://stackoverflow.com/questions/16196268/where-should-i-put-my-own-python-module-so-that-it-can-be-imported Stackoverflow thread] that you should find helpful.
 
