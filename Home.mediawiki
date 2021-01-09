@@ -34,3 +34,30 @@ The following [https://en.wikipedia.org/wiki/Generation_of_primes#Prime_sieves s
 ** [Tests]
 
 == How to use this code ==
+This repository has python (3) codes. 
+
+The codes for generating primes which use sieves are in a folder called `PrimeSieves`. There is a `__init__.py` file in it. This will enable you to use it like a module. 
+
+I am assuming the following directory structure.
+
+```
+Your-working-directory/
+     |
+     |--- test.py     #or your python(3) code 
+     |
+     |--- PrimeSieves/
+     |        |
+     |        |--- __init__.py
+     |        |--- Erastothenes.py
+     |        |--- Sundaram.py
+     |        |--- ...
+     |        |--- ...
+     |
+```
+
+I will assume that `test.py` is your python(3) code in the examples.
+
+So you have two options - Put `PrimeSieves/` (along with its contents) in
+1. your working directory
+2. a separate path where you place your other modules for importing. Here is a [https://stackoverflow.com/questions/16196268/where-should-i-put-my-own-python-module-so-that-it-can-be-imported Stackoverflow thread] that you should find helpful.
+
